@@ -28,9 +28,9 @@ class UX {
 		name: "UX.js",
 		version: "2.0",
 		description: "UX.JS | JavaScript framework",
-		copyright: "(c) 2024 activelore",
+		copyright: "(c) 2024 flaneurette",
 		license: "GNU",
-		homepage: "https://github.com/activelore/UX.js",
+		homepage: "https://github.com/flaneurette/UX.js",
 		instanceid: Date.now()
 	};
 	

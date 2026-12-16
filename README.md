@@ -1,6 +1,6 @@
 # UX.js
 
-<img src="https://github.com/activelore/UX.js/blob/main/examples/images/UX-logo.png" />
+<img src="https://github.com/flaneurette/UX.js/blob/main/examples/images/UX-logo.png" />
 
 UX.js is a powerful and lightweight JavaScript framework designed for building both single-page applications (SPAs) and multi-page applications (MPAs) with ease. It provides a structured and efficient approach to frontend development, enabling developers to create dynamic, interactive, and highly responsive web applications for better user experiences.
 
@@ -28,7 +28,7 @@ The release of UX.js v1.8 brings significant improvements, making the framework 
 
 Components are reusable HTML fragments with a .ux extension. UX.js components separates HTML from scripts, and renders these components within a HTML page asynchronously with the :render or :route attribute. For a demo, see UX-render.html in the examples folder.
 
-<img src="https://github.com/activelore/UX.js/blob/main/examples/images/render_flowchart.png" />
+<img src="https://github.com/flaneurette/UX.js/blob/main/examples/images/render_flowchart.png" />
 
 ### UX Components (.ux Files)
 A UX component is a self-contained UI element written in .ux format. It is possible to call all UX.js one-way attribute bindings to achieve certain features.
